@@ -17,6 +17,21 @@ A perfect, fully functional clone of the Airbnb web application built with **Nex
 
 ---
 
+## 🌐 Live Demo & Deployment
+
+The application is deployed and live!
+
+- **Live Frontend (Vercel)**: [https://frontend-moi1thbnr-vigneshs-projects-ee589416.vercel.app](https://frontend-moi1thbnr-vigneshs-projects-ee589416.vercel.app)
+- **Live Backend (Render)**: [https://airbnb-clone-api-q5ha.onrender.com](https://airbnb-clone-api-q5ha.onrender.com)
+- **API Documentation (Swagger UI)**: [https://airbnb-clone-api-q5ha.onrender.com/docs](https://airbnb-clone-api-q5ha.onrender.com/docs)
+
+### Deployment Architecture
+- **Frontend**: Deployed on **Vercel** for optimal Next.js performance and global edge caching. The `NEXT_PUBLIC_API_URL` environment variable is securely configured to point to the live Render backend.
+- **Backend**: Deployed as a web service on **Render's Free Tier**. A custom `render.yaml` Blueprint is used at the repository root to automatically install dependencies, seed the SQLite database, and launch the Uvicorn server on every push to the `master` branch.
+*(Note: Because the backend is on a free tier, it sleeps after 15 minutes of inactivity. The first request after a sleep period may take ~30-50 seconds to wake up.)*
+
+---
+
 ## 📁 Architecture Overview
 
 ```
