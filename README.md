@@ -21,7 +21,7 @@ A perfect, fully functional clone of the Airbnb web application built with **Nex
 
 The application is deployed and live!
 
-- **Live Frontend (Vercel)**: [https://frontend-moi1thbnr-vigneshs-projects-ee589416.vercel.app](https://frontend-moi1thbnr-vigneshs-projects-ee589416.vercel.app)
+- **Live Frontend (Vercel)**: [https://air-bnb-clone-scalar.vercel.app/](https://air-bnb-clone-scalar.vercel.app/)
 - **Live Backend (Render)**: [https://airbnb-clone-api-q5ha.onrender.com](https://airbnb-clone-api-q5ha.onrender.com)
 - **API Documentation (Swagger UI)**: [https://airbnb-clone-api-q5ha.onrender.com/docs](https://airbnb-clone-api-q5ha.onrender.com/docs)
 
